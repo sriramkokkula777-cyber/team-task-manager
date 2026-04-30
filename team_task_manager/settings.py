@@ -25,7 +25,13 @@ SECRET_KEY = "django-insecure-%*4see$sfp==^#yve+q_l!+5tj2*%e^#v#xqffrcph*s4@#n^#
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
+CSRF_TRUSTED_ORIGINS = [
+    'https://59a6bd4a892682.lhr.life', 
+    'https://41b14fe58bc5d7ab-152-57-153-184.serveousercontent.com', 
+    'https://9d2241fbe673cb6b-152-57-153-184.serveousercontent.com',
+    'https://taskflow-production-030d.up.railway.app'
+]
 
 
 # Application definition
